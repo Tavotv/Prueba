@@ -1,6 +1,5 @@
 #EXTM3U
 
-##### DEPORTES #####
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/world-latin-america/espn-lam.png" group-title="Deportes",ESPN HD
 http://181.225.96.99:8000/play/a06g/index.m3u8
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/world-latin-america/espn-2-lam.png" group-title="Deportes",ESPN 2 HD
@@ -21,7 +20,6 @@ http://181.225.96.99:8000/play/a06q/index.m3u8
 http://181.225.96.99:8000/play/a027/index.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/DuSSrHV.png" group-title="Deportes",Win
 http://181.225.96.99:8000/play/a088/index.m3u8
-
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/world-latin-america/espn-lam.png" group-title="Deportes",ESPN HD
 http://181.225.96.100:8000/play/a06g/index.m3u8
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/world-latin-america/espn-2-lam.png" group-title="Deportes",ESPN 2 HD
@@ -42,7 +40,6 @@ http://181.225.96.100:8000/play/a06q/index.m3u8
 http://181.225.96.100:8000/play/a027/index.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/DuSSrHV.png" group-title="Deportes",Win
 http://181.225.96.100:8000/play/a088/index.m3u8
-
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/world-latin-america/espn-lam.png" group-title="Deportes",ESPN HD
 http://181.225.96.98:8000/play/a06g/index.m3u8
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/world-latin-america/espn-2-lam.png" group-title="Deportes",ESPN 2 HD
@@ -63,7 +60,6 @@ http://181.225.96.98:8000/play/a06q/index.m3u8
 http://181.225.96.98:8000/play/a027/index.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/DuSSrHV.png" group-title="Deportes",Win
 http://181.225.96.98:8000/play/a088/index.m3u8
-
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/world-latin-america/espn-lam.png" group-title="Deportes",ESPN HD
 http://181.225.96.101:8000/play/a06g/index.m3u8
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/world-latin-america/espn-2-lam.png" group-title="Deportes",ESPN 2 HD
@@ -84,7 +80,6 @@ http://181.225.96.101:8000/play/a06q/index.m3u8
 http://181.225.96.101:8000/play/a027/index.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/DuSSrHV.png" group-title="Deportes",Win
 http://181.225.96.101:8000/play/a088/index.m3u8
-
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/world-latin-america/espn-lam.png" group-title="Deportes",ESPN HD
 http://181.225.96.102:8000/play/a06g/index.m3u8
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/world-latin-america/espn-2-lam.png" group-title="Deportes",ESPN 2 HD
@@ -105,7 +100,6 @@ http://181.225.96.102:8000/play/a06q/index.m3u8
 http://181.225.96.102:8000/play/a027/index.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/DuSSrHV.png" group-title="Deportes",Win
 http://181.225.96.102:8000/play/a088/index.m3u8
-
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/world-latin-america/azteca-deportes-lam.png" group-title="Deportes",AZTECA DEPORTES HD
 http://181.225.190.242:8000/play/a009
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/world-latin-america/espn-lam.png" group-title="Deportes",ESPN 1 HD
@@ -127,252 +121,91 @@ http://181.225.190.242:8000/play/a04e
 #EXTINF:-1 tvg-logo="https://i.imgur.com/DuSSrHV.png" group-title="Deportes",WINSPORTS HD
 http://181.225.190.242:8000/play/a03r
 
-##### CINE Y SERIES #####
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/world-latin-america/a-and-e-lam.png" group-title="Cine y Series",AE HD
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/world-latin-america/a-and-e-lam.png" group-title="TV en vivo",AE HD
 http://181.225.96.99:8000/play/a063/index.m3u8
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/world-latin-america/amc-lam.png" group-title="Cine y Series",AMC HD
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/world-latin-america/amc-lam.png" group-title="TV en vivo",AMC HD
 http://181.225.96.99:8000/play/a06b/index.m3u8
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/world-latin-america/axn-lam.png" group-title="Cine y Series",AXN HD
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/world-latin-america/axn-lam.png" group-title="TV en vivo",AXN HD
 http://181.225.96.99:8000/play/a072/index.m3u8
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/world-latin-america/cine-canal-lam.png" group-title="Cine y Series",Cinecanal HD
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/world-latin-america/cine-canal-lam.png" group-title="TV en vivo",Cinecanal HD
 http://181.225.96.99:8000/play/a06y/index.m3u8
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/world-latin-america/cinemax-lam.png" group-title="Cine y Series",Cinemax
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/world-latin-america/cinemax-lam.png" group-title="TV en vivo",Cinemax
 http://181.225.96.99:8000/play/a05p/index.m3u8
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/world-latin-america/de-pelicula-lam.png" group-title="Cine y Series",De Pelicula
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/world-latin-america/de-pelicula-lam.png" group-title="TV en vivo",De Pelicula
 http://181.225.96.99:8000/play/a08h/index.m3u8
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/world-latin-america/fx-lam.png" group-title="Cine y Series",FX HD
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/world-latin-america/fx-lam.png" group-title="TV en vivo",FX HD
 http://181.225.96.99:8000/play/a076/index.m3u8
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/world-latin-america/golden-edge-lam.png" group-title="Cine y Series",Golden Edge
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/world-latin-america/golden-edge-lam.png" group-title="TV en vivo",Golden Edge
 http://181.225.96.99:8000/play/a07m/index.m3u8
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/world-latin-america/golden-lam.png" group-title="Cine y Series",Golden HD
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/world-latin-america/golden-lam.png" group-title="TV en vivo",Golden HD
 http://181.225.96.99:8000/play/a07g/index.m3u8
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/world-latin-america/pasiones-lam.png" group-title="Cine y Series",Pasiones HD
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/world-latin-america/pasiones-lam.png" group-title="TV en vivo",Pasiones HD
 http://181.225.96.99:8000/play/a06k/index.m3u8
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/world-latin-america/sony-channel-lam.png" group-title="Cine y Series",Sony HD
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/world-latin-america/sony-channel-lam.png" group-title="TV en vivo",Sony HD
 http://181.225.96.99:8000/play/a070/index.m3u8
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/world-latin-america/sony-movies-lam.png" group-title="Cine y Series",Sony Movies
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/world-latin-america/sony-movies-lam.png" group-title="TV en vivo",Sony Movies
 http://181.225.96.99:8000/play/a060/index.m3u8
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/world-latin-america/space-lam.png" group-title="Cine y Series",Space HD
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/world-latin-america/space-lam.png" group-title="TV en vivo",Space HD
 http://181.225.96.99:8000/play/a074/index.m3u8
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/world-latin-america/star-channel-lam.png" group-title="Cine y Series",Star Channel HD
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/world-latin-america/star-channel-lam.png" group-title="TV en vivo",Star Channel HD
 http://181.225.96.99:8000/play/a077/index.m3u8
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/world-latin-america/studio-universal-lam.png" group-title="Cine y Series",Studio Universal HD
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/world-latin-america/studio-universal-lam.png" group-title="TV en vivo",Studio Universal HD
 http://181.225.96.99:8000/play/a07a/index.m3u8
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/world-latin-america/tcm-lam.png" group-title="Cine y Series",TCM
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/world-latin-america/tcm-lam.png" group-title="TV en vivo",TCM
 http://181.225.96.99:8000/play/a07o/index.m3u8
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/world-latin-america/tnt-lam.png" group-title="Cine y Series",TNT HD
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/world-latin-america/tnt-lam.png" group-title="TV en vivo",TNT HD
 http://181.225.96.99:8000/play/a06x/index.m3u8
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/world-latin-america/tnt-novelas-lam.png" group-title="Cine y Series",TNT Novelas HD
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/world-latin-america/tnt-novelas-lam.png" group-title="TV en vivo",TNT Novelas HD
 http://181.225.96.99:8000/play/a06d/index.m3u8
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/world-latin-america/tnt-series-lam.png" group-title="Cine y Series",TNT Series HD
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/world-latin-america/tnt-series-lam.png" group-title="TV en vivo",TNT Series HD
 http://181.225.96.99:8000/play/a06c/index.m3u8
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/world-latin-america/tlnovelas-lam.png" group-title="Cine y Series",Tlnovelas
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/world-latin-america/tlnovelas-lam.png" group-title="TV en vivo",Tlnovelas
 http://181.225.96.99:8000/play/a08k/index.m3u8
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/world-latin-america/universal-channel-lam.png" group-title="Cine y Series",UNIVERSAL CHANNEL HD
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/world-latin-america/universal-channel-lam.png" group-title="TV en vivo",UNIVERSAL CHANNEL HD
 http://181.225.96.99:8000/play/a066/index.m3u8
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/world-latin-america/warner-tv-lam.png" group-title="Cine y Series",Warner TV HD
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/world-latin-america/warner-tv-lam.png" group-title="TV en vivo",Warner TV HD
 http://181.225.96.99:8000/play/a071/index.m3u8
-
-# (Los demás servidores 96.100 / 96.98 / 96.101 / 96.102 tienen los mismos logos)
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/world-latin-america/a-and-e-lam.png" group-title="Cine y Series",AE HD
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/world-latin-america/a-and-e-lam.png" group-title="TV en vivo",AE HD
 http://181.225.96.100:8000/play/a063/index.m3u8
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/world-latin-america/amc-lam.png" group-title="Cine y Series",AMC HD
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/world-latin-america/amc-lam.png" group-title="TV en vivo",AMC HD
 http://181.225.96.100:8000/play/a06b/index.m3u8
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/world-latin-america/axn-lam.png" group-title="Cine y Series",AXN HD
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/world-latin-america/axn-lam.png" group-title="TV en vivo",AXN HD
 http://181.225.96.100:8000/play/a072/index.m3u8
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/world-latin-america/cine-canal-lam.png" group-title="Cine y Series",Cinecanal HD
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/world-latin-america/cine-canal-lam.png" group-title="TV en vivo",Cinecanal HD
 http://181.225.96.100:8000/play/a06y/index.m3u8
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/world-latin-america/cinemax-lam.png" group-title="Cine y Series",Cinemax
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/world-latin-america/cinemax-lam.png" group-title="TV en vivo",Cinemax
 http://181.225.96.100:8000/play/a05p/index.m3u8
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/world-latin-america/de-pelicula-lam.png" group-title="Cine y Series",De Pelicula
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/world-latin-america/de-pelicula-lam.png" group-title="TV en vivo",De Pelicula
 http://181.225.96.100:8000/play/a08h/index.m3u8
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/world-latin-america/fx-lam.png" group-title="Cine y Series",FX HD
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/world-latin-america/fx-lam.png" group-title="TV en vivo",FX HD
 http://181.225.96.100:8000/play/a076/index.m3u8
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/world-latin-america/golden-edge-lam.png" group-title="Cine y Series",Golden Edge
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/world-latin-america/golden-edge-lam.png" group-title="TV en vivo",Golden Edge
 http://181.225.96.100:8000/play/a07m/index.m3u8
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/world-latin-america/golden-lam.png" group-title="Cine y Series",Golden HD
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/world-latin-america/golden-lam.png" group-title="TV en vivo",Golden HD
 http://181.225.96.100:8000/play/a07g/index.m3u8
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/world-latin-america/pasiones-lam.png" group-title="Cine y Series",Pasiones HD
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/world-latin-america/pasiones-lam.png" group-title="TV en vivo",Pasiones HD
 http://181.225.96.100:8000/play/a06k/index.m3u8
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/world-latin-america/sony-channel-lam.png" group-title="Cine y Series",Sony HD
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/world-latin-america/sony-channel-lam.png" group-title="TV en vivo",Sony HD
 http://181.225.96.100:8000/play/a070/index.m3u8
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/world-latin-america/sony-movies-lam.png" group-title="Cine y Series",Sony Movies
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/world-latin-america/sony-movies-lam.png" group-title="TV en vivo",Sony Movies
 http://181.225.96.100:8000/play/a060/index.m3u8
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/world-latin-america/space-lam.png" group-title="Cine y Series",Space HD
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/world-latin-america/space-lam.png" group-title="TV en vivo",Space HD
 http://181.225.96.100:8000/play/a074/index.m3u8
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/world-latin-america/star-channel-lam.png" group-title="Cine y Series",Star Channel HD
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/world-latin-america/star-channel-lam.png" group-title="TV en vivo",Star Channel HD
 http://181.225.96.100:8000/play/a077/index.m3u8
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/world-latin-america/studio-universal-lam.png" group-title="Cine y Series",Studio Universal HD
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/world-latin-america/studio-universal-lam.png" group-title="TV en vivo",Studio Universal HD
 http://181.225.96.100:8000/play/a07a/index.m3u8
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/world-latin-america/tcm-lam.png" group-title="Cine y Series",TCM
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/world-latin-america/tcm-lam.png" group-title="TV en vivo",TCM
 http://181.225.96.100:8000/play/a07o/index.m3u8
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/world-latin-america/tnt-lam.png" group-title="Cine y Series",TNT HD
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/world-latin-america/tnt-lam.png" group-title="TV en vivo",TNT HD
 http://181.225.96.100:8000/play/a06x/index.m3u8
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/world-latin-america/tnt-novelas-lam.png" group-title="Cine y Series",TNT Novelas HD
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/world-latin-america/tnt-novelas-lam.png" group-title="TV en vivo",TNT Novelas HD
 http://181.225.96.100:8000/play/a06d/index.m3u8
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/world-latin-america/tnt-series-lam.png" group-title="Cine y Series",TNT Series HD
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/world-latin-america/tnt-series-lam.png" group-title="TV en vivo",TNT Series HD
 http://181.225.96.100:8000/play/a06c/index.m3u8
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/world-latin-america/tlnovelas-lam.png" group-title="Cine y Series",Tlnovelas
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/world-latin-america/tlnovelas-lam.png" group-title="TV en vivo",Tlnovelas
 http://181.225.96.100:8000/play/a08k/index.m3u8
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/world-latin-america/universal-channel-lam.png" group-title="Cine y Series",UNIVERSAL CHANNEL HD
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/world-latin-america/universal-channel-lam.png" group-title="TV en vivo",UNIVERSAL CHANNEL HD
 http://181.225.96.100:8000/play/a066/index.m3u8
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/world-latin-america/warner-tv-lam.png" group-title="Cine y Series",Warner TV HD
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/world-latin-america/warner-tv-lam.png" group-title="TV en vivo",Warner TV HD
 http://181.225.96.100:8000/play/a071/index.m3u8
-
-# Continúa igual para 96.98, 96.101 y 96.102 (mismos logos)
-
-# Servidor 181.225.190.242
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/world-latin-america/a-and-e-lam.png" group-title="Cine y Series",A&E
-http://181.225.190.242:8000/play/a002
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/world-latin-america/axn-lam.png" group-title="Cine y Series",AXN
-http://181.225.190.242:8000/play/a005
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/world-latin-america/azteca-cinema-lam.png" group-title="Cine y Series",AZTECA CINEMA
-http://181.225.190.242:8000/play/a006
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/world-latin-america/azteca-corazon-lam.png" group-title="Cine y Series",AZTECA CORAZON
-http://181.225.190.242:8000/play/a008
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/world-latin-america/cine-canal-lam.png" group-title="Cine y Series",CINE CANAL HD
-http://181.225.190.242:8000/play/a00v
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/world-latin-america/de-pelicula-lam.png" group-title="Cine y Series",DEPELICULA HD
-http://181.225.190.242:8000/play/a015
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/world-latin-america/fx-lam.png" group-title="Cine y Series",FX HD
-http://181.225.190.242:8000/play/a01v
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/world-latin-america/golden-edge-lam.png" group-title="Cine y Series",GOLDEN EDGE HD
-http://181.225.190.242:8000/play/a01w
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/world-latin-america/golden-lam.png" group-title="Cine y Series",GOLDEN HD
-http://181.225.190.242:8000/play/a01y
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/world-latin-america/sony-channel-lam.png" group-title="Cine y Series",SONY CHANNEL
-http://181.225.190.242:8000/play/a02u
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/world-latin-america/sony-movies-lam.png" group-title="Cine y Series",SONY MOVIES
-http://181.225.190.242:8000/play/a02v
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/world-latin-america/space-lam.png" group-title="Cine y Series",SPACE SD
-http://181.225.190.242:8000/play/a02w
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/world-latin-america/star-channel-lam.png" group-title="Cine y Series",STAR CHANNEL HD
-http://181.225.190.242:8000/play/a02x
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/world-latin-america/studio-universal-lam.png" group-title="Cine y Series",STUDIO UNIVERSAL
-http://181.225.190.242:8000/play/a02y
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/world-latin-america/tcm-lam.png" group-title="Cine y Series",TCM SD
-http://181.225.190.242:8000/play/a02z
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/world-latin-america/tlnovelas-lam.png" group-title="Cine y Series",TLNOVELAS HD
-http://181.225.190.242:8000/play/a03f
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/world-latin-america/tnt-novelas-lam.png" group-title="Cine y Series",TNT NOVELAS SD
-http://181.225.190.242:8000/play/a03h
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/world-latin-america/tnt-lam.png" group-title="Cine y Series",TNT SD
-http://181.225.190.242:8000/play/a03i
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/world-latin-america/tnt-series-lam.png" group-title="Cine y Series",TNT SERIES SD
-http://181.225.190.242:8000/play/a03j
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/world-latin-america/universal-channel-lam.png" group-title="Cine y Series",UNIVERSAL CHANNEL
-http://181.225.190.242:8000/play/a03m
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/world-latin-america/usa-network-lam.png" group-title="Cine y Series",USA
-http://181.225.190.242:8000/play/a03p
-
-##### ENTRETENIMIENTO #####
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/world-latin-america/comedy-central-lam.png" group-title="Entretenimiento",Comedy Central HD
-http://181.225.96.99:8000/play/a064/index.m3u8
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/world-latin-america/distrito-comedia-lam.png" group-title="Entretenimiento",Distrito Comedia
-http://181.225.96.99:8000/play/a08m/index.m3u8
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/world-latin-america/e-entertainment-lam.png" group-title="Entretenimiento",E! Entertainment TV
-http://181.225.96.99:8000/play/a08n/index.m3u8
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/world-latin-america/lifetime-lam.png" group-title="Entretenimiento",Lifetime
-http://181.225.96.99:8000/play/a05w/index.m3u8
-#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/8/8f/Telemundo_logo_2018.svg/512px-Telemundo_logo_2018.svg.png" group-title="Entretenimiento",Telemundo
-http://181.225.96.99:8000/play/a05t/index.m3u8
-
-# (Repite los mismos logos para los demás servidores 96.100, 96.98, 96.101, 96.102)
-
-# Servidor 190.242
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/world-latin-america/azteca-clic-lam.png" group-title="Entretenimiento",AZTECA CLIC
-http://181.225.190.242:8000/play/a007
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/world-latin-america/azteca-internacional-lam.png" group-title="Entretenimiento",AZTECA INTERNACIONAL
-http://181.225.190.242:8000/play/a00a
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/world-latin-america/distrito-comedia-lam.png" group-title="Entretenimiento",DISTRITO COMEDIA HD
-http://181.225.190.242:8000/play/a01g
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/world-latin-america/e-entertainment-lam.png" group-title="Entretenimiento",E! HD
-http://181.225.190.242:8000/play/a01i
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/world-latin-america/lifetime-lam.png" group-title="Entretenimiento",LIFETIME
-http://181.225.190.242:8000/play/a029
-#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/8/8f/Telemundo_logo_2018.svg/512px-Telemundo_logo_2018.svg.png" group-title="Entretenimiento",TELEMUNDO HD
-http://181.225.190.242:8000/play/a039
-#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/9/9a/Univision_logo.svg/512px-Univision_logo.svg.png" group-title="Entretenimiento",UNIVISION HD
-http://181.225.190.242:8000/play/a03n
-
-##### NACIONALES Y REGIONALES #####
-#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/8/85/CaracolTelevisi%C3%B3n2019.png/512px-CaracolTelevisi%C3%B3n2019.png" group-title="Nacionales y Regionales",CARACOL TV HD
-http://181.225.96.99:8000/play/a09d/index.m3u8
-#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/8/85/CaracolTelevisi%C3%B3n2019.png/512px-CaracolTelevisi%C3%B3n2019.png" group-title="Nacionales y Regionales",Canal Caracol
-http://181.225.96.99:8000/play/a07w/index.m3u8
-#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/0/0b/Logo_RCN_Televisi%C3%B3n.png" group-title="Nacionales y Regionales",Canal RCN
-http://181.225.96.99:8000/play/a07x/index.m3u8
-#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/0/0b/Logo_RCN_Televisi%C3%B3n.png" group-title="Nacionales y Regionales",RCN HD
-http://181.225.96.99:8000/play/a09e/index.m3u8
-#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/4/4f/Las_Estrellas_logo_%282016%29.png/512px-Las_Estrellas_logo_%282016%29.png" group-title="Nacionales y Regionales",Las Estrellas HD
-http://181.225.96.99:8000/play/a06p/index.m3u8
-#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/5/59/Se%C3%B1al_Colombia_logo.svg/512px-Se%C3%B1al_Colombia_logo.svg.png" group-title="Nacionales y Regionales",Senal Colombia
-http://181.225.96.99:8000/play/a080/index.m3u8
-#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/8/85/CaracolTelevisi%C3%B3n2019.png/512px-CaracolTelevisi%C3%B3n2019.png" group-title="Nacionales y Regionales",CARACOL HD 2
-http://181.225.96.99:8000/play/a08v/index.m3u8
-#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/0/0b/Logo_RCN_Televisi%C3%B3n.png" group-title="Nacionales y Regionales",RCN HD 2
-http://181.225.96.99:8000/play/a08w/index.m3u8
-
-# (Aplica los mismos logos a todos los servidores restantes)
-
-##### NOTICIAS E INTERNACIONALES #####
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/world-latin-america/cnn-en-espanol-lam.png" group-title="Noticias e Internacionales",CNN Español
-http://181.225.96.99:8000/play/a05o/index.m3u8
-#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/7/79/Deutsche_Welle_logo.svg/512px-Deutsche_Welle_logo.svg.png" group-title="Noticias e Internacionales",DW Español
-http://181.225.96.99:8000/play/a07u/index.m3u8
-#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/8/8a/France_24_logo.svg/512px-France_24_logo.svg.png" group-title="Noticias e Internacionales",France 24
-http://181.225.96.99:8000/play/a07t/index.m3u8
-#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/0/0e/TeleSUR_logo.svg/512px-TeleSUR_logo.svg.png" group-title="Noticias e Internacionales",Telesur
-http://181.225.96.99:8000/play/a02t/index.m3u8
-
-##### INFANTIL #####
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/world-latin-america/cartoon-network-lam.png" group-title="Infantil",Cartoon Network HD
-http://181.225.96.99:8000/play/a06h/index.m3u8
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/world-latin-america/discovery-kids-lam.png" group-title="Infantil",Discovery Kids HD
-http://181.225.96.99:8000/play/a05z/index.m3u8
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/world-latin-america/disney-channel-lam.png" group-title="Infantil",Disney Channel
-http://181.225.96.99:8000/play/a08g/index.m3u8
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/world-latin-america/disney-jr-lam.png" group-title="Infantil",Disney Jr.
-http://181.225.96.99:8000/play/a08f/index.m3u8
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/world-latin-america/nickelodeon-lam.png" group-title="Infantil",Nickelodeon HD
-http://181.225.96.99:8000/play/a06m/index.m3u8
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/world-latin-america/nick-jr-lam.png" group-title="Infantil",Nick Jr
-http://181.225.96.99:8000/play/a08a/index.m3u8
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/world-latin-america/tooncast-lam.png" group-title="Infantil",Tooncast
-http://181.225.96.99:8000/play/a05u/index.m3u8
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/world-latin-america/adult-swim-lam.png" group-title="Infantil",Adult Swim
-http://181.225.96.99:8000/play/a05x/index.m3u8
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/world-latin-america/baby-tv-lam.png" group-title="Infantil",Baby TV
-http://181.225.96.99:8000/play/a05n/index.m3u8
-
-##### DOCUMENTALES Y ESTILO DE VIDA #####
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/world-latin-america/animal-planet-lam.png" group-title="Documentales y Estilo de Vida",Animal Planet
-http://181.225.96.99:8000/play/a06t/index.m3u8
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/world-latin-america/discovery-channel-lam.png" group-title="Documentales y Estilo de Vida",Discovery Channel HD
-http://181.225.96.99:8000/play/a06u/index.m3u8
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/world-latin-america/discovery-home-and-health-lam.png" group-title="Documentales y Estilo de Vida",Discovery H&H
-http://181.225.96.99:8000/play/a07r/index.m3u8
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/world-latin-america/history-channel-lam.png" group-title="Documentales y Estilo de Vida",History Channel HD
-http://181.225.96.99:8000/play/a06v/index.m3u8
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/world-latin-america/nat-geo-lam.png" group-title="Documentales y Estilo de Vida",Nat Geo HD
-http://181.225.96.99:8000/play/a06w/index.m3u8
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/world-latin-america/tlc-lam.png" group-title="Documentales y Estilo de Vida",TLC
-http://181.225.96.99:8000/play/a05r/index.m3u8
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/world-latin-america/investigation-discovery-lam.png" group-title="Documentales y Estilo de Vida",ID HD
-http://181.225.96.99:8000/play/a073/index.m3u8
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/world-latin-america/food-network-lam.png" group-title="Documentales y Estilo de Vida",Food Network
-http://181.225.96.99:8000/play/a05y/index.m3u8
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/world-latin-america/el-gourmet-lam.png" group-title="Documentales y Estilo de Vida",El Gourmet HD
-http://181.225.96.99:8000/play/a065/index.m3u8
-
-##### MÚSICA Y RADIO #####
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/world-latin-america/htv-lam.png" group-title="Música y Radio",HTV
-http://181.225.96.99:8000/play/a07j/index.m3u8
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/world-latin-america/mtv-lam.png" group-title="Música y Radio",MTV HD
-http://181.225.96.99:8000/play/a06f/index.m3u8
-
-##### RELIGIÓN #####
-#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/8/8e/EWTN_logo.svg/512px-EWTN_logo.svg.png" group-title="Religión",EWTN
-http://181.225.96.99:8000/play/a05v/index.m3u8
-#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/4/4e/Enlace_logo.svg/512px-Enlace_logo.svg.png" group-title="Religión",Enlace
-http://181.225.96.99:8000/play/a08l/index.m3u8
